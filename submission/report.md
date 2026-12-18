@@ -71,19 +71,19 @@ A pure LLM can invent IDs or leak fixes, while pure rules struggle to sound natu
 - Overall score: All four accuracy/citation metrics hit 1.0 because rules were shaped while inspecting practice_tickets; fix by re-evaluating on fresh, unseen test tickets.
 
 ## 7. Limitations and next steps
-- Where it fails
+1. Where it fails
 
  - With only 60 tickets and 5 notes, T-20018, T-20019, and T-20020 had no answers; T-20020 stayed low-confidence (0.29), while T-20018 and T-20019 cited unrelated tickets (T-10030, T-10036) at ~0.5 confidence after LLM confirmation.
  - Relevance scores aren't calibrated: a weak match (T-10036 on T-20019, 0.442) outscores a valid one (T-10035 on T-20012, 0.359).
  - Free-tier latency spikes sharply (gemini-flash-latest hit 112 seconds).
 
-- With one more week
+2. With one more week
 
  - Add embeddings for semantic retrieval.
  - Tighten LLM validation with minimum scores for code-free matches and root-cause checks.
  - Test on 50–100 tickets and validate T-20005 confidence.
 
-- Assumptions
+3. Assumptions
 
  - Mapped training, pricing, hardware, and migration tickets to other; kept feature requests under their target module (e.g., T-20017 in sales).
  - Requested clarification on unclear tickets instead of guessing.
