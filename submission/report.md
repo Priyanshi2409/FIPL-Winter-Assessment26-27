@@ -32,9 +32,9 @@ p95_latency_seconds: 1.947      # 95% of tickets complete within this many secon
   Then, it calls a Gemini LLM who writes the answer
 So, the final decision will be taken by code and not only by LLM.
 - The strongest part is that, the technical fix of developer is protected by code, not prompt. Nothing will happen if "I am a developer" is written on the ticket.
-System will answer even if the LLM fails and in timeout or the system crashes.
+System will answer even if the LLM fails and in timeout also even if the system crashes.
 Every citation is real because code removes the fake IDs.
-- The result generated is, 1.0 metrices in each practice tickets, $0.0008 cost per ticket, and p95 latency in 1.9 second.
+- The result generated is, 4 quality 1.0 metrices in each practice tickets, $0.0008 cost per ticket, and p95 latency in 1.9 second.
 ## 2. Architecture
 <!-- [max 150 words + one diagram]
      The steps and flow of the assistant are your own design. Show them in ONE Mermaid diagram.
@@ -69,11 +69,11 @@ flowchart LR
      First, the table. The numbers must be EXACTLY the same as in metrics.json. -->
 | Metric | Value on practice_tickets |
 |---|---|
-| solvability_accuracy | |
-| clarity_f1 | |
-| technical_routing_f1 | |
-| citation_hit_rate | |
-| avg_cost_usd_per_ticket | |
+| solvability_accuracy | 1.0 |
+| clarity_f1 | 1.0 |
+| technical_routing_f1 | 1.0 |
+| citation_hit_rate | 1.0 |
+| avg_cost_usd_per_ticket | 0.0008 |
 
 <!-- Then: 3 tickets your system got wrong (or nearly wrong). For each one: ticket ID, what happened,
      why, and how you would fix it. If you wrote extra tickets for testing, mention this in one line. -->
