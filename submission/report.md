@@ -42,7 +42,7 @@ Every citation is real because code removes the fake IDs.
      State in one line why you chose this flow over a simpler one. -->
 ```mermaid
 flowchart LR
-  A[New ticket] --> B[...]
+    A[New ticket] --> B[Clean text] --> C[Search past tickets and notes] --> D[Rules check] --> E[LLM call] --> F[Final decision] --> G[Check citations] --> H[Hide dev fix] --> I[Confidence] --> J[Output JSON]
 ```
 
 ## 3. How it decides
