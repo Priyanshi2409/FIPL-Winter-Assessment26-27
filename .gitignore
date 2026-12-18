@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+index/
+.cache/
+predictions.jsonl
+eval_predictions.jsonl
+eval_report.md
+my_tickets.jsonl
